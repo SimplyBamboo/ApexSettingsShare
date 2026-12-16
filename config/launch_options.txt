@@ -1,0 +1,1 @@
+-novid +fps_max 130 +exec autoexec.cfg +mat_letterbox_aspect_min 1.0 +mat_letterbox_aspect_threshold 0
